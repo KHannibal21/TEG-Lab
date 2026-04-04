@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "TEG-Lab",
+    "slug": "TEGLab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/teg_lab-icon.png",
+    "scheme": "teglab",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/teg_lab-icon.png",
+        "backgroundImage": "./assets/images/teg_lab-icon.png",
+        "monochromeImage": "./assets/images/teg_lab-icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.khannibal.VoyagerInterstellarJourney"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/teg_lab-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/teg_lab-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
